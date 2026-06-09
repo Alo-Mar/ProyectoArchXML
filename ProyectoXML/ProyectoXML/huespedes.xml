@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<huespedes>
+    <HUESPED>
+        <ID>24689</ID>
+        <NOMBRE>Azucena</NOMBRE>
+        <APELLIDOS>Mendoza</APELLIDOS>
+        <PROCEDENCIA>Santa Ana</PROCEDENCIA>
+    </HUESPED>
+    <HUESPED>
+        <ID>123545</ID>
+        <NOMBRE>Maria Jose</NOMBRE>
+        <APELLIDOS>Bautista</APELLIDOS>
+        <PROCEDENCIA>Mexico</PROCEDENCIA>
+    </HUESPED>
+    <HUESPED>
+        <ID>98765</ID>
+        <NOMBRE>Asuncion</NOMBRE>
+        <APELLIDOS>Garcia</APELLIDOS>
+        <PROCEDENCIA>Oaxaca</PROCEDENCIA>
+    </HUESPED>
+</huespedes>
